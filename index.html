@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sánchez Santofimia | Inmobiliaria, Abogados y Gestoría en Getafe</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header / Nav -->
+    <nav>
+        <div class="container nav-container">
+            <div class="brand">
+                <i class="fa-solid fa-scale-balanced brand-icon"></i>
+                Sánchez Santofimia
+                <span class="brand-subtitle">Servicios Integrales</span>
+            </div>
+            <div class="nav-links">
+                <a href="#servicios">Servicios</a>
+                <a href="#inmuebles">Inmuebles</a>
+                <a href="#contacto">Contacto</a>
+            </div>
+            <button class="btn btn-primary open-modal-btn">Pedir Cita</button>
+            <button class="mobile-menu-btn"><i class="fa-solid fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="inicio">
+        <div class="container">
+            <div class="hero-content reveal">
+                <div class="hero-badge">Est. 2014 &bull; Getafe</div>
+                <h1 class="hero-title">Gestión Integra de su Patrimonio</h1>
+                <p class="hero-desc">Expertos en el sector inmobiliario, asesoramiento legal corporativo y gestoría de
+                    empresas en Madrid Sur.</p>
+                <div class="hero-buttons">
+                    <a href="#inmuebles" class="btn btn-primary">Ver Inmuebles</a>
+                    <a href="#servicios" class="btn btn-outline-white">Conocer Servicios</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Servicios Section -->
+    <section id="servicios" class="section bg-light">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">Nuestros Servicios</h2>
+                <p class="section-subtitle">Soluciones integrales para su patrimonio, empresa y tranquilidad legal, todo
+                    en un mismo lugar.</p>
+            </div>
+            <div class="services-grid reveal">
+                <!-- Service 1: Inmobiliaria -->
+                <div class="service-card">
+                    <i class="fa-solid fa-house-user service-icon"></i>
+                    <h3>Gestión Inmobiliaria</h3>
+                    <p>Compra, venta y alquiler de inmuebles con asesoramiento personalizado y valoración profesional.
+                    </p>
+                </div>
+                <!-- Service 2: Abogados -->
+                <div class="service-card">
+                    <i class="fa-solid fa-scale-balanced service-icon"></i>
+                    <h3>Despacho de Abogados</h3>
+                    <p>Representación de clientes en ámbito jurídico. Resolvemos sus conflictos legales con la máxima
+                        discreción y eficacia.</p>
+                </div>
+                <!-- Service 3: Gestoría -->
+                <div class="service-card">
+                    <i class="fa-solid fa-file-signature service-icon"></i>
+                    <h3>Gestoría de Empresas</h3>
+                    <p>Trámites administrativos, gestión fiscal, laboral y contable para empresas y autónomos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Inmuebles Destacados Section -->
+    <section id="inmuebles" class="section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">Cartera de Inmuebles</h2>
+                <p class="section-subtitle">Descubra nuestra selección exclusiva de propiedades en Getafe y alrededores.
+                </p>
+            </div>
+
+            <!-- Portfolio Tabs -->
+            <div class="portfolio-tabs reveal">
+                <button class="tab-btn active" data-filter="all">Todos</button>
+                <button class="tab-btn" data-filter="venta">En Venta</button>
+                <button class="tab-btn" data-filter="alquiler">Alquiler</button>
+                <button class="tab-btn" data-filter="vendido">Vendidos</button>
+            </div>
+
+            <!-- Porfolio Grid -->
+            <div class="portfolio-grid reveal">
+                <!-- Propiedad 1 -->
+                <a href="property-detail.html" class="property-card" data-category="venta" style="display: block;">
+                    <div class="property-img">
+                        <img src="assets/casa_chalet.png" alt="Chalet Adosado">
+                        <span class="property-badge">En Venta</span>
+                    </div>
+                    <div class="property-content">
+                        <h3 class="property-price">450.000 €</h3>
+                        <h4 class="property-title">Chalet Adosado de Lujo</h4>
+                        <p class="property-location"><i class="fa-solid fa-location-dot"></i> Sector III, Getafe</p>
+                        <div class="property-features">
+                            <span><i class="fa-solid fa-bed"></i> 4 Hab.</span>
+                            <span><i class="fa-solid fa-bath"></i> 3 Baños</span>
+                            <span><i class="fa-solid fa-ruler-combined"></i> 210 m²</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Propiedad 2 -->
+                <a href="property-detail.html" class="property-card" data-category="alquiler" style="display: block;">
+                    <div class="property-img">
+                        <img src="assets/piso_madrid.png" alt="Piso Reformado">
+                        <span class="property-badge badge-rent">Alquiler</span>
+                    </div>
+                    <div class="property-content">
+                        <h3 class="property-price">1.200 €/mes</h3>
+                        <h4 class="property-title">Piso Luminoso Reformado</h4>
+                        <p class="property-location"><i class="fa-solid fa-location-dot"></i> Centro, Getafe</p>
+                        <div class="property-features">
+                            <span><i class="fa-solid fa-bed"></i> 2 Hab.</span>
+                            <span><i class="fa-solid fa-bath"></i> 1 Baño</span>
+                            <span><i class="fa-solid fa-ruler-combined"></i> 85 m²</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Propiedad 3 (Caso de exito falso) -->
+                <a href="property-detail.html" class="property-card" data-category="vendido" style="display: block;">
+                    <div class="property-img">
+                        <div class="sold-overlay">VENDIDO EN 15 DÍAS</div>
+                        <img src="assets/piso_madrid.png" alt="Ático Vendido" style="filter: grayscale(80%);">
+                        <span class="property-badge badge-sold">Éxito</span>
+                    </div>
+                    <div class="property-content">
+                        <h3 class="property-price">---</h3>
+                        <h4 class="property-title">Ático con Terraza</h4>
+                        <p class="property-location"><i class="fa-solid fa-location-dot"></i> Getafe Norte</p>
+                        <div class="property-features">
+                            <span><i class="fa-solid fa-bed"></i> 3 Hab.</span>
+                            <span><i class="fa-solid fa-bath"></i> 2 Baños</span>
+                            <span><i class="fa-solid fa-ruler-combined"></i> 110 m²</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="text-center reveal" style="text-align: center; margin-top: 40px;">
+                <button class="btn btn-outline-navy">Ver todas las propiedades</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contacto">
+        <div class="container">
+            <div class="footer-layout">
+                <div class="footer-brand">
+                    <h3>Sánchez Santofimia SL.</h3>
+                    <p>C/ Ramón y Cajal, nº10 1ºA<br> 28902 Getafe (Madrid)</p>
+                </div>
+                <div class="footer-contact">
+                    <p><i class="fa-solid fa-phone"></i> 916 019 629 &bull; 672 666 274</p>
+                    <p><i class="fa-solid fa-envelope"></i> INMSANTOFIMIA@GMAIL.COM</p>
+                </div>
+            </div>
+            <div class="copyright"
+                style="margin-top: 40px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.1); font-size: 0.8rem; color: #a0a4a8; display: flex; justify-content: space-between;">
+                <span>&copy; 2026 Sánchez Santofimia SL. Todos los derechos reservados.</span>
+                <span><a href="#" style="text-decoration: underline; color: inherit;">Política de Privacidad y
+                        RGPD</a></span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Booking Modal (Cita Previa) -->
+    <div id="bookingModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-header">
+                <h2>Solicitar Cita Previa</h2>
+                <p>Seleccione sus preferencias y uno de nuestros expertos le atenderá.</p>
+            </div>
+
+            <form id="bookingForm" class="booking-form">
+                <!-- User Details -->
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Nombre / Empresa *</label>
+                        <input type="text" id="name" required placeholder="Su nombre o razón social">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Teléfono Móvil *</label>
+                        <input type="tel" id="phone" required placeholder="Ej: 600123456"
+                            pattern="^(\+34\s?)?[6789]\d{8}$" title="Debe ser un número español válido (9 dígitos)">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="email">Correo Electrónico *</label>
+                    <input type="email" id="email" required placeholder="su-email@ejemplo.com">
+                </div>
+
+                <!-- Service Selection -->
+                <div class="form-group">
+                    <label>¿Qué servicio necesita? *</label>
+                    <div class="service-selector">
+                        <div class="service-option" data-service="inmobiliaria">
+                            <i class="fa-solid fa-house"></i>
+                            <span>Inmobiliaria (Comprar/Vender)</span>
+                        </div>
+                        <div class="service-option" data-service="legal">
+                            <i class="fa-solid fa-gavel"></i>
+                            <span>Abogados (Legal)</span>
+                        </div>
+                        <div class="service-option" data-service="gestoria">
+                            <i class="fa-solid fa-briefcase"></i>
+                            <span>Gestoría (Empresas)</span>
+                        </div>
+                    </div>
+                    <input type="hidden" id="selectedService" required>
+                </div>
+
+                <!-- Professional Selection (Dynamic) -->
+                <div class="form-group" id="professionalGroup" style="display: none;">
+                    <label>Seleccione Asesor / Formato *</label>
+                    <select id="professional" required>
+                        <option value="" disabled selected>-- Elige una opción --</option>
+                    </select>
+                </div>
+
+                <!-- Date and Time -->
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="date">Fecha de la Cita *</label>
+                        <input type="date" id="date" required>
+                    </div>
+                </div>
+
+                <div class="form-group" id="timeSlotsGroup" style="display: none;">
+                    <label>Horas Disponibles</label>
+                    <div class="time-slots-grid" id="timeSlots">
+                        <!-- Slots generated by JS -->
+                    </div>
+                    <input type="hidden" id="selectedTime" required>
+                </div>
+
+                <button type="submit" class="btn btn-primary submit-btn">Confirmar Reserva</button>
+            </form>
+
+            <div id="successMessage" class="success-message" style="display: none;">
+                <div class="success-icon"><i class="fa-regular fa-circle-check"></i></div>
+                <h3>¡Cita Confirmada!</h3>
+                <p>Hemos registrado su reserva correctamente. En breve recibirá un correo electrónico con los detalles y
+                    confirmación final de la cita.</p>
+                <div style="margin-top: 20px; text-align: center;">
+                    <button class="btn btn-outline-navy close-success-btn">Cerrar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/34672666274?text=Hola,%20quisiera%20más%20información%20sobre%20sus%20servicios%20inmobiliarios"
+        class="whatsapp-float" target="_blank" rel="noopener noreferrer" title="Contáctanos por WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
